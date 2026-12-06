@@ -5,12 +5,16 @@ format: html
 ---
 
 ::: {.callout-important collapse=false}
+## 📢  Examen No. 2 
+
+![](../figures/PRA2026-EXAMEN2.png)
+
+::: 
+
+::: {.callout-important collapse=true}
 ## 📢  Informe No. 1 
 
-![](PRA_INFORME1.png)
-
-[Informe 1's repository](https://drive.google.com/drive/folders/1p0NEJLCDr9F81VsXEBETzn_-eO1yrdWa?usp=sharing)
-
+![](../figures/PRA2026-INFORME1.png)
 :::
 
 
