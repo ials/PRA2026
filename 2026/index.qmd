@@ -7,6 +7,13 @@ format: html
 ::: {.callout-important collapse=false}
 ## 📢  Examen No. 2 
 
+![](../figures/PRA2026_NotaFinal.png)
+:::
+
+
+::: {.callout-important collapse=true}
+## 📢  Examen No. 2 
+
 ![](../figures/PRA2026-EXAMEN2.png)
 
 ::: 
